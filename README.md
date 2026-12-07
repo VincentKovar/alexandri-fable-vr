@@ -13,6 +13,8 @@ The full iteration 2 spec is in [docs/iteration-2-spec.md](docs/iteration-2-spec
 
 <img width="3738" height="2218" alt="VR-Library" src="https://github.com/user-attachments/assets/347c2e7c-798c-4be6-9f27-28264f8faf82" />
 
+<img width="3732" height="2204" alt="VR-library-book" src="https://github.com/user-attachments/assets/7b9fbd61-913f-40e9-b7ce-758a7e6a165e" />
+
 ## Run it locally
 
 The page is a single `index.html`. It loads Three.js and GSAP from CDNs, so it needs an internet connection.
