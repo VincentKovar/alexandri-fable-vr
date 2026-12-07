@@ -11,6 +11,8 @@ A cozy, walkable 3D library you can enter on desktop or in a VR headset (WebXR).
 
 The full iteration 2 spec is in [docs/iteration-2-spec.md](docs/iteration-2-spec.md). Where the project is going (personal library and branded storefront) and the phased roadmap are in [docs/PRD.md](docs/PRD.md).
 
+<img width="3738" height="2218" alt="VR-Library" src="https://github.com/user-attachments/assets/347c2e7c-798c-4be6-9f27-28264f8faf82" />
+
 ## Run it locally
 
 The page is a single `index.html`. It loads Three.js and GSAP from CDNs, so it needs an internet connection.
